@@ -6,7 +6,7 @@ Nato da `app-hevy-insights` il 2026-11-06 (ADR 0007, 0011, 0012 di quel progetto
 ## Cosa contiene
 - Java 25, Spring Boot 4.1.2, Maven; web, actuator, JPA, Flyway, Postgres; Testcontainers per i test.
 - Package: `controller` → `service` → `repository`, più `exception`, `config`, `model` (`dto`), `security`, `utils` (`Constants`). `LayerDependencyTests` controlla il verso delle dipendenze.
-- Qualità: JaCoCo in ogni `mvn verify`; PIT nel profilo `mutation` e nel workflow settimanale; SonarQube Cloud nella CI (si attiva con i secrets).
+- Qualità: JaCoCo in ogni `mvn verify`; PIT nel profilo `mutation` e nel workflow `Mutation testing` (a ogni PR, ogni lunedì e a mano; il check `pit` è obbligatorio nel ruleset); SonarQube Cloud nella CI (si attiva con i secrets).
 - GitHub: CI, Dependabot, dependency review, template di PR e issue, `CODEOWNERS`, `SECURITY.md`.
 - Documenti per Claude Code: `CLAUDE.md` (regole), `docs/STATO.md` (stato), `docs/linee-guida.md` (linee guida), `docs/adr/` (decisioni).
 - `.env` letto in locale se esiste (`spring.config.import`), mai nei test.
