@@ -1,7 +1,7 @@
 name: Dependency review
 
 # On every PR: fails if the PR adds a dependency with a known vulnerability of high severity or worse
-# (free on public repositories).
+# (free on public repositories). Skipped while the repository is private: GitHub Free does not support it there.
 
 on:
   pull_request:
@@ -11,6 +11,7 @@ permissions:
 
 jobs:
   dependency-review:
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
