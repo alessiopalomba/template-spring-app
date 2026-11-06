@@ -164,6 +164,8 @@
                                 <param>XML</param>
                             </outputFormats>
                             <timestampedReports>false</timestampedReports>
+                            <!-- The empty skeleton may have no mutations yet: do not fail the required check for that. -->
+                            <failWhenNoMutations>false</failWhenNoMutations>
                         </configuration>
                     </plugin>
                 </plugins>
