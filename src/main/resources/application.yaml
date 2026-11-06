@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: app-template
+  config:
+    # Local settings from the project .env (KEY=VALUE, ignored by Git), read only if the file exists.
+    # Real environment variables and system properties override it. Tests point APP_ENV_FILE to a missing file.
+    import: optional:file:${APP_ENV_FILE:.env}[.properties]
+  # Local run against the shared Postgres of platform-infra (one database and one user per project).
+  # Tests do not use this: they get a Testcontainers Postgres via @ServiceConnection.
+  datasource:
+    url: jdbc:postgresql://localhost:5432/app_template
+    username: app_template
+    password: ${APP_DB_PASSWORD:}
+  jpa:
+    hibernate:
+      # Flyway owns the schema: Hibernate only checks that entities match it.
+      ddl-auto: validate
+    open-in-view: false
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
