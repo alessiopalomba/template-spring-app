@@ -29,7 +29,7 @@ git mv "src/main/java/$BASE_DIR/$PKG/TemplateApplication.java" "src/main/java/$B
 git mv "src/test/java/$BASE_DIR/$PKG/TemplateApplicationTests.java" "src/test/java/$BASE_DIR/$PKG/${CLASS}Tests.java"
 grep -rl --include='*.java' "$BASE.template" src | xargs sed -i "s/$BASE\.template/$BASE.$PKG/g"
 grep -rl --include='*.java' 'TemplateApplication' src | xargs sed -i "s/TemplateApplication/$CLASS/g"
-sed -i "s/$BASE\.template/$BASE.$PKG/g; s/<artifactId>app-template<\/artifactId>/<artifactId>$ARTIFACT<\/artifactId>/; s/<name>app-template<\/name>/<name>$ARTIFACT<\/name>/" pom.xml
+sed -i "s/$BASE\.template/$BASE.$PKG/g; s/<artifactId>app-template<\/artifactId>/<artifactId>$ARTIFACT<\/artifactId>/; s/<name>app-template<\/name>/<name>$ARTIFACT<\/name>/; s/<description>.*<\/description>/<description>$ARTIFACT<\/description>/" pom.xml
 
 # Application name and local database (one database and one user per project, see platform-infra).
 sed -i "s/name: app-template/name: $ARTIFACT/; s/app_template/$PKG/g" src/main/resources/application.yaml
