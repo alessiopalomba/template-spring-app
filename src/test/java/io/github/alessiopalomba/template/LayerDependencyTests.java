@@ -1,4 +1,4 @@
-package io.github.nofortunateson.template;
+package io.github.alessiopalomba.template;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -21,7 +21,7 @@ import org.junit.jupiter.api.Test;
  */
 class LayerDependencyTests {
 
-    private static final String ROOT_PACKAGE = "io.github.nofortunateson.template";
+    private static final String ROOT_PACKAGE = "io.github.alessiopalomba.template";
     private static final Path MAIN_SOURCES = Path.of("src/main/java", ROOT_PACKAGE.split("\\."));
     private static final Pattern APP_REFERENCE =
             Pattern.compile(Pattern.quote(ROOT_PACKAGE) + "\\.([a-z]+(?:\\.[a-z]+)?)");

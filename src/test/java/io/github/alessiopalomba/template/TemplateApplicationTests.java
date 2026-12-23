@@ -1,4 +1,4 @@
-package io.github.nofortunateson.template;
+package io.github.alessiopalomba.template;
 
 import static org.assertj.core.api.Assertions.assertThat;
 

@@ -11,7 +11,7 @@
         <relativePath/>
     </parent>
 
-    <groupId>io.github.nofortunateson</groupId>
+    <groupId>io.github.alessiopalomba</groupId>
     <artifactId>app-template</artifactId>
     <version>0.1.0-SNAPSHOT</version>
     <name>app-template</name>
@@ -154,10 +154,10 @@
                         </dependencies>
                         <configuration>
                             <targetClasses>
-                                <param>io.github.nofortunateson.template.*</param>
+                                <param>io.github.alessiopalomba.template.*</param>
                             </targetClasses>
                             <targetTests>
-                                <param>io.github.nofortunateson.template.*Tests</param>
+                                <param>io.github.alessiopalomba.template.*Tests</param>
                             </targetTests>
                             <outputFormats>
                                 <param>HTML</param>
