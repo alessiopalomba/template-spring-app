@@ -1,7 +1,7 @@
 # template-spring-app
 Modello per le nuove app Spring Boot di Alessio: struttura dei package, CI, qualità del codice, sicurezza e documenti di lavoro per Claude Code, già pronti.
 
-Nato da `app-hevy-insights` il 2026-11-06 (ADR 0007, 0011, 0012 di quel progetto).
+Nato da `app-ghisa` (allora `app-hevy-insights`) il 2026-11-06 (ADR 0007, 0011, 0012 di quel progetto).
 
 ## Cosa contiene
 - Java 25, Spring Boot 4.1.2, Maven; web, actuator, JPA, Flyway, Postgres; Testcontainers per i test.

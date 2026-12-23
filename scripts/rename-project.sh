@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # Turns a fresh copy of template-spring-app into a named project. Run once, from the repository root:
 #   bash scripts/rename-project.sh <artifact-id> <package-name>
-# Example: bash scripts/rename-project.sh app-hevy-insights hevyinsights
-#   -> artifactId app-hevy-insights, package io.github.alessiopalomba.hevyinsights,
-#      class HevyinsightsApplication, local database and user hevyinsights.
+# Example: bash scripts/rename-project.sh app-ghisa ghisa
+#   -> artifactId app-ghisa, package io.github.alessiopalomba.ghisa,
+#      class GhisaApplication, local database and user ghisa.
 set -euo pipefail
 
 ARTIFACT="${1:-}"
