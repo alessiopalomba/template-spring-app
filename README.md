@@ -13,9 +13,9 @@ Nato da `app-hevy-insights` il 2026-11-06 (ADR 0007, 0011, 0012 di quel progetto
 
 ## Nuovo progetto, passo per passo
 1. Su GitHub: **Use this template** → crea il repository (per esempio `app-nome`).
-2. Clona e rinomina: `bash scripts/rename-project.sh app-nome nome` (artifactId `app-nome`, package `io.github.nofortunateson.nome`).
+2. Clona e rinomina: `bash scripts/rename-project.sh app-nome nome` (artifactId `app-nome`, package `io.github.alessiopalomba.nome`).
 3. Compila i segnaposto `<...>` in `CLAUDE.md` e `docs/STATO.md`, scrivi il primo ADR (`docs/adr/0001-...md`) con lo scopo.
-4. Applica le impostazioni di GitHub (un template copia i file, non le impostazioni): `bash ../../platform/platform-infra/scripts/configure-github-repo.sh NoFortunateSon/app-nome`.
+4. Applica le impostazioni di GitHub (un template copia i file, non le impostazioni): `bash ../../platform/platform-infra/scripts/configure-github-repo.sh alessiopalomba/app-nome`.
 5. Database locale: aggiungi lo script del progetto in `platform-infra/postgres/init/` (vedi il README di `platform-infra`) e la password in `.env`.
 6. SonarQube Cloud (facoltativo): importa il repository, spegni l'analisi automatica, crea un token; su GitHub secret `SONAR_TOKEN` e variabili `SONAR_ORGANIZATION`, `SONAR_PROJECT_KEY`.
 

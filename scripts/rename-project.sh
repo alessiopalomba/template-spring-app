@@ -2,14 +2,14 @@
 # Turns a fresh copy of template-spring-app into a named project. Run once, from the repository root:
 #   bash scripts/rename-project.sh <artifact-id> <package-name>
 # Example: bash scripts/rename-project.sh app-hevy-insights hevyinsights
-#   -> artifactId app-hevy-insights, package io.github.nofortunateson.hevyinsights,
+#   -> artifactId app-hevy-insights, package io.github.alessiopalomba.hevyinsights,
 #      class HevyinsightsApplication, local database and user hevyinsights.
 set -euo pipefail
 
 ARTIFACT="${1:-}"
 PKG="${2:-}"
-BASE="io.github.nofortunateson"
-BASE_DIR="io/github/nofortunateson"
+BASE="io.github.alessiopalomba"
+BASE_DIR="io/github/alessiopalomba"
 
 if [[ ! "$ARTIFACT" =~ ^[a-z][a-z0-9-]*$ ]] || [[ ! "$PKG" =~ ^[a-z][a-z0-9]*$ ]]; then
     echo "usage: bash scripts/rename-project.sh <artifact-id: lower-case, digits, dashes> <package-name: lower-case, digits>" >&2

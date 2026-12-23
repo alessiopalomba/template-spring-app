@@ -1,6 +1,6 @@
 # CLAUDE.md - <project name>
 
-Read this file first in every session. Owner: Alessio Palomba (GitHub account NoFortunateSon).
+Read this file first in every session. Owner: Alessio Palomba (GitHub account alessiopalomba).
 Created from `template-spring-app`: replace every `<...>` placeholder, then delete this line.
 
 ## What this project is
@@ -31,7 +31,7 @@ Follow `docs/linee-guida.md` in every change and tick its checklist before calli
 
 ## Stack baseline
 - Java 25 (OpenJDK builds only), Spring Boot 4.1, Maven (no Gradle), Postgres. Pin exact versions only after checking the official pages; the build must pass.
-- Maven `groupId`: `io.github.nofortunateson`. Root package: `<root package>` (set by `scripts/rename-project.sh`).
+- Maven `groupId`: `io.github.alessiopalomba`. Root package: `<root package>` (set by `scripts/rename-project.sh`).
 - Local ports: Spring apps use 8080-8099. Local services come from the shared compose in the `platform-infra` repo (one database and one user per project).
 
 ## Architecture
