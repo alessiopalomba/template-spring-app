@@ -2,7 +2,7 @@ name: Mutation testing
 
 # PIT changes the code on purpose and checks that some test fails. It runs on every pull request, weekly and
 # on demand: the protect-main ruleset applied by platform-infra's configure-github-repo.sh requires the `pit`
-# check (app-hevy-insights ADR 0011, addendum of 2026-11-07). The HTML report is attached to the run as an artifact.
+# check (app-ghisa (formerly app-hevy-insights) ADR 0011, addendum of 2026-11-07). The HTML report is attached to the run as an artifact.
 
 on:
   pull_request:
