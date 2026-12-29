@@ -1,4 +1,7 @@
 # template-spring-app
+
+[![CI](https://github.com/alessiopalomba/template-spring-app/actions/workflows/ci.yml/badge.svg)](https://github.com/alessiopalomba/template-spring-app/actions/workflows/ci.yml) [![Mutation testing](https://github.com/alessiopalomba/template-spring-app/actions/workflows/mutation.yml/badge.svg)](https://github.com/alessiopalomba/template-spring-app/actions/workflows/mutation.yml) ![Java 25](https://img.shields.io/badge/Java%2025-orange) ![Spring Boot 4](https://img.shields.io/badge/Spring%20Boot%204-6db33f)
+
 Modello per le nuove app Spring Boot di Alessio: struttura dei package, CI, qualità del codice, sicurezza e documenti di lavoro per Claude Code, già pronti.
 
 Nato da `app-ghisa` (allora `app-hevy-insights`) il 2026-11-06 (ADR 0007, 0011, 0012 di quel progetto).
